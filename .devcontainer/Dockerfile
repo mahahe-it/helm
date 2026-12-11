@@ -8,7 +8,7 @@ ARG PIPX_VERSION=1.7.1*
 ARG JQ_VERSION=1.7.1*
 # single-file release binaries
 # renovate: datasource=github-releases depName=kubernetes/kubernetes extractVersion=^v(?<version>.+)$
-ARG KUBECTL_VERSION=1.37.2
+ARG KUBECTL_VERSION=1.37.4
 # renovate: datasource=github-releases depName=mikefarah/yq extractVersion=^v(?<version>.+)$
 ARG YQ_VERSION=4.54.3
 # renovate: datasource=github-releases depName=kubernetes-sigs/kind extractVersion=^v(?<version>.+)$
@@ -17,20 +17,20 @@ ARG KIND_VERSION=0.33.0
 ARG JUST_VERSION=1.59.0
 # tarball releases
 # renovate: datasource=github-releases depName=helm/helm extractVersion=^v(?<version>.+)$
-ARG HELM_VERSION=4.3.2
+ARG HELM_VERSION=4.3.3
 # renovate: datasource=github-releases depName=helm/chart-testing extractVersion=^v(?<version>.+)$
 ARG CT_VERSION=3.15.0
 # renovate: datasource=github-releases depName=norwoodj/helm-docs extractVersion=^v(?<version>.+)$
-ARG HELM_DOCS_VERSION=1.14.2
+ARG HELM_DOCS_VERSION=1.15.1
 # renovate: datasource=github-releases depName=oras-project/oras extractVersion=^v(?<version>.+)$
 ARG ORAS_VERSION=1.4.0
 # renovate: datasource=github-releases depName=sigstore/cosign extractVersion=^v(?<version>.+)$
-ARG COSIGN_VERSION=3.1.4
+ARG COSIGN_VERSION=3.1.6
 # renovate: datasource=github-releases depName=cli/cli extractVersion=^v(?<version>.+)$
-ARG GH_VERSION=2.105.0
+ARG GH_VERSION=2.107.0
 # helm plugins
 # renovate: datasource=github-releases depName=helm-unittest/helm-unittest extractVersion=^v(?<version>.+)$
-ARG HELM_UNITTEST_VERSION=1.2.1
+ARG HELM_UNITTEST_VERSION=1.3.0
 # pipx (global: /opt/pipx, bins in /usr/local/bin, so the host user finds
 # them too when the image runs as a distrobox)
 # renovate: datasource=pypi depName=pre-commit
