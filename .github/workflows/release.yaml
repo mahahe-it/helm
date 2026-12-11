@@ -14,7 +14,7 @@ concurrency:
 
 env:
   # renovate: datasource=github-releases depName=helm/helm
-  HELM_VERSION: v4.3.2
+  HELM_VERSION: v4.3.3
 
 jobs:
   release-please:
@@ -33,7 +33,7 @@ jobs:
           client-id: ${{ vars.MAHAHE_BOT_CLIENT_ID }}
           private-key: ${{ secrets.MAHAHE_BOT_PRIVATE_KEY }}
 
-      - uses: googleapis/release-please-action@v5.0.0
+      - uses: googleapis/release-please-action@v5.0.2
         id: release
         with:
           token: ${{ steps.app-token.outputs.token }}
